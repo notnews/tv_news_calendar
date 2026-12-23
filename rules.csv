@@ -1,0 +1,36 @@
+network,hour,expected,start,end,basis,source
+foxnewsw,23,Fox News at Night,2023-07-17,2025-03-15,documented,https://press.foxnews.com/2023/06/26/fox-news-channel-to-debut-new-primetime-lineup-on-july-17th
+foxnewsw,23,Gutfeld!,2022-02-01,2023-07-16,documented,https://www.foxnews.com/press/2021/03/fox-news-channels-gutfeld-to-debut-on-monday-april-5-at-11-pmet
+foxnewsw,22,Gutfeld!,2023-07-17,2025-03-15,documented,https://press.foxnews.com/2023/06/26/fox-news-channel-to-debut-new-primetime-lineup-on-july-17th
+foxnewsw,21,Hannity,2022-02-01,2025-03-15,documented,https://press.foxnews.com/2017/09/laura-ingraham-to-host-the-ingraham-angle-weeknights-at-10pmet-on-fox-news-channel
+foxnewsw,22,The Ingraham Angle,2022-02-01,2023-07-16,documented,https://press.foxnews.com/2017/09/laura-ingraham-to-host-the-ingraham-angle-weeknights-at-10pmet-on-fox-news-channel
+foxnewsw,19,The Ingraham Angle,2023-07-17,2025-03-15,documented,https://press.foxnews.com/2023/06/26/fox-news-channel-to-debut-new-primetime-lineup-on-july-17th
+foxnewsw,18,Special Report With Bret Baier,2022-02-01,2025-03-15,proxy,https://www.foxnews.com/story/liberal-and-conservative-publications-come-together-about-iraq
+foxnewsw,17,The Five,2022-02-01,2025-03-15,documented,https://press.foxnews.com/2017/09/laura-ingraham-to-host-the-ingraham-angle-weeknights-at-10pmet-on-fox-news-channel
+foxnewsw,15,The Story With Martha MacCallum,2022-02-01,2025-03-15,documented,https://www.foxnews.com/press/2021/01/fox-news-channel-to-launch-new-daytime-programming-lineup
+foxnewsw,20,Tucker Carlson Tonight,2022-02-01,2023-04-21,documented,https://press.foxnews.com/2017/04/bill-oreilly-to-depart-fox-news-channel
+foxnewsw,16,Your World,2022-02-01,2025-01-20,proxy,https://www.foxnews.com/story/gary-story-president-of-six-flags
+foxnewsw,16,The Will Cain Show,2025-01-21,2025-03-15,regular,https://press.foxnews.com/2025/01/fox-news-media-announces-weekday-and-weekend-programming-changes
+foxnewsw,19,Jesse Watters Primetime,2022-02-01,2023-07-16,regular,https://press.foxnews.com/2022/01/jesse-watters-named-permanent-host-of-fox-news-channels-7pm-hour
+foxnewsw,20,Fox News Tonight,2023-04-24,2023-07-16,regular,https://press.foxnews.com/2023/04/24/fox-news-media-and-tucker-carlson-part-ways
+foxnewsw,20,Jesse Watters Primetime,2023-07-17,2025-03-15,regular,https://press.foxnews.com/2023/06/26/fox-news-channel-to-debut-new-primetime-lineup-on-july-17th
+cnnw,20,Anderson Cooper 360,2022-02-01,2025-03-15,pilot,https://cnnpressroom.blogs.cnn.com/2011/08/08/ac360-on-the-frontlines-of-famine-airs-at-8pm-et-and-10pm-et/
+cnnw,19,Erin Burnett OutFront,2022-02-01,2025-03-15,pilot,https://cnnpressroom.blogs.cnn.com/2011/09/28/11547/
+cnnw,22,Don Lemon Tonight,2022-02-01,2022-10-07,pilot,https://www.bet.com/article/36attf/don-lemon-signs-off-final-time-cnn-primetime
+cnnw,22,CNN Tonight,2022-10-10,2023-10-06,pilot,https://cnnpressroom.blogs.cnn.com/2022/09/22/cnn-announces-new-programming-lineup-through-midterm-elections/
+cnnw,23,CNN Tonight,2022-10-10,2023-10-06,pilot,https://cnnpressroom.blogs.cnn.com/2022/09/22/cnn-announces-new-programming-lineup-through-midterm-elections/
+cnnw,15,CNN Newsroom,2022-02-01,2023-04-16,regular,https://cnnpressroom.blogs.cnn.com/2021/02/17/cnn-announces-new-morning-and-dayside-lineup/
+cnnw,15,CNN News Central,2023-04-17,2025-03-15,regular,https://cnnpressroom.blogs.cnn.com/2023/03/29/cnn-announces-premiere-dates-for-cnn-news-central/
+cnnw,16,The Lead With Jake Tapper,2022-02-01,2025-03-02,regular,https://cnnpressroom.blogs.cnn.com/2021/01/11/cnn-announces-new-washington-based-anchor-roles/
+cnnw,17,The Lead With Jake Tapper,2022-02-01,2022-10-09,regular,https://cnnpressroom.blogs.cnn.com/2021/01/11/cnn-announces-new-washington-based-anchor-roles/
+cnnw,17,The Situation Room With Wolf Blitzer,2022-10-10,2022-11-11,regular,https://cnnpressroom.blogs.cnn.com/2022/09/22/cnn-announces-new-programming-lineup-through-midterm-elections/
+cnnw,17,The Lead With Jake Tapper,2022-11-12,2025-03-02,regular,https://cnnpressroom.blogs.cnn.com/2021/01/11/cnn-announces-new-washington-based-anchor-roles/
+cnnw,18,The Situation Room With Wolf Blitzer,2022-02-01,2025-03-02,regular,https://cnnpressroom.blogs.cnn.com/2021/01/11/cnn-announces-new-washington-based-anchor-roles/
+cnnw,16,The Arena With Kasie Hunt,2025-03-03,2025-03-15,regular,https://www.newscaststudio.com/2025/03/04/the-arena-kasie-hunt-cnn-the-lead/
+cnnw,17,The Lead With Jake Tapper,2025-03-03,2025-03-15,regular,https://www.newscaststudio.com/2025/03/04/the-arena-kasie-hunt-cnn-the-lead/
+cnnw,18,The Lead With Jake Tapper,2025-03-03,2025-03-15,regular,https://www.newscaststudio.com/2025/03/04/the-arena-kasie-hunt-cnn-the-lead/
+cnnw,21,CNN Tonight,2022-10-10,2022-11-11,regular,https://cnnpressroom.blogs.cnn.com/2022/09/22/cnn-announces-new-programming-lineup-through-midterm-elections/
+cnnw,21,The Source With Kaitlan Collins,2023-07-10,2025-03-15,regular,https://www.thewrap.com/cnn-kaitlan-collins-show-the-source-july/
+cnnw,23,Don Lemon Tonight,2022-02-01,2022-10-07,regular,https://cnnpressroom.blogs.cnn.com/2021/12/20/cnn-has-second-most-watched-year-ever-in-2021/
+cnnw,22,CNN NewsNight With Abby Phillip,2023-10-16,2025-03-15,regular,https://cnnpressroom.blogs.cnn.com/2023/08/14/cnn-announces-new-programming-lineup-prime-weekends-dayside-anchors-schedule/
+cnnw,23,Laura Coates Live,2023-10-16,2025-03-15,regular,https://cnnpressroom.blogs.cnn.com/2023/08/14/cnn-announces-new-programming-lineup-prime-weekends-dayside-anchors-schedule/
