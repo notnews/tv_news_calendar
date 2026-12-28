@@ -38,6 +38,8 @@ The December 23, 2026 snapshot draws on [Fox program periods](https://github.com
 
 A citation can establish a time slot without establishing every date in the range. We assumed continuity after the Fox source calendar ended on August 20, 2024 and after the CNN pilot ended on December 31, 2024, except where a later rule supersedes it. The end of the CNN Tonight run is approximate. Special events, substitutions and limited series such as [King Charles](https://cnnpressroom.blogs.cnn.com/2023/11/20/cnn-announces-premiere-date-for-new-primetime-series-king-charles/) can displace the regular lineup.
 
+For comparisons limited to the original calendars, filter on the Eastern date as well as `basis`. After August 20, 2024, the Fox schedule carries forward 888 `documented` hours and 257 `proxy` hours. After December 31, 2024, CNN carries forward 106 `pilot` hours.
+
 ## Rebuild
 
 Use Python 3.9 or later with the America/New_York time zone available. The only data input is `rules.csv`. No downloads or credentials are needed.
